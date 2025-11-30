@@ -1,0 +1,97 @@
+# flavor.toml
+
+[mgr]
+cwd = { fg = "#8be9fd" }
+
+# Hovered
+hovered         = { fg = "#f8f8f2", bg = "#44475a" }
+preview_hovered = { underline = true }
+
+# Find
+find_keyword  = { fg = "#f1fa8c", italic = true }
+find_position = { fg = "#ff79c6", bg = "reset", italic = true }
+
+# Marker
+marker_copied   = { fg = "#50fa7b", bg = "#50fa7b" }
+marker_cut      = { fg = "#ff5555", bg = "#ff5555" }
+marker_marked   = { fg = "#8be9fd", bg = "#8be9fd" }
+marker_selected = { fg = "#f1fa8c", bg = "#f1fa8c" }
+
+# Tab
+tab_active   = { fg = "#282a36", bg = "#bd93f9" }
+tab_inactive = { fg = "#f8f8f2", bg = "#44475a" }
+tab_width    = 1
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#6272a4" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+separator_style = { fg = "#44475a", bg = "#44475a" }
+
+# Mode
+mode_normal = { fg = "#282a36", bg = "#bd93f9", bold = true }
+mode_select = { fg = "#282a36", bg = "#f1fa8c", bold = true }
+mode_unset  = { fg = "#282a36", bg = "#ff5555", bold = true }
+
+# Progress
+progress_label  = { fg = "#f8f8f2", bold = true }
+progress_normal = { fg = "#6272a4", bg = "#44475a" }
+progress_error  = { fg = "#ff5555", bg = "#44475a" }
+
+# Permissions
+permissions_t = { fg = "#bd93f9" }
+permissions_r = { fg = "#f1fa8c" }
+permissions_w = { fg = "#ff5555" }
+permissions_x = { fg = "#50fa7b" }
+permissions_s = { fg = "#6272a4" }
+
+[input]
+border   = { fg = "#6272a4" }
+title    = { fg = "#f8f8f2" }
+value    = { fg = "#f8f8f2" }
+selected = { bg = "#44475a" }
+
+[select]
+border   = { fg = "#6272a4" }
+active   = { fg = "#ff79c6" }
+inactive = { fg = "#f8f8f2" }
+
+[tasks]
+border  = { fg = "#6272a4" }
+title   = { fg = "#f8f8f2" }
+hovered = { underline = true }
+
+[which]
+mask            = { bg = "#44475a" }
+cand            = { fg = "#8be9fd" }
+rest            = { fg = "#6272a4" }
+desc            = { fg = "#ff79c6" }
+separator       = "  "
+separator_style = { fg = "#44475a" }
+
+[notify]
+title_info  = { fg = "#50fa7b" }
+title_warn  = { fg = "#f1fa8c" }
+title_error = { fg = "#ff5555" }
+
+icon_info  = ""
+icon_warn  = ""
+icon_error = ""
+
+[file_type]
+rules = [
+	{ mime = "image/*", fg = "#bd93f9" },
+	{ mime = "video/*", fg = "#f1fa8c" },
+	{ mime = "audio/*", fg = "#f1fa8c" },
+	{ mime = "application/zip", fg = "#ff79c6" },
+	{ mime = "application/gzip", fg = "#ff79c6" },
+	{ mime = "application/tar", fg = "#ff79c6" },
+	{ mime = "application/bzip", fg = "#ff79c6" },
+	{ mime = "application/bzip2", fg = "#ff79c6" },
+	{ mime = "application/7z-compressed", fg = "#ff79c6" },
+	{ mime = "application/rar", fg = "#ff79c6" },
+	{ mime = "application/xz", fg = "#ff79c6" },
+]
