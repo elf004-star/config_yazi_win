@@ -25,6 +25,7 @@ ueberzug_offset = [ 0, 0, 0, 0 ]
 [opener]
 edit = [
     { run = 'nvim "%*"', block = true,  desc = "Neovim" },
+    { run = 'vim "%*"', block = true,  desc = "vim" },
     { run = 'code "%*"', orphan = true, desc = "VS Code" },
     { run = 'notepad "%*"', orphan = true, desc = "Notepad" },
 ]
